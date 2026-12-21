@@ -6,8 +6,8 @@ import { Hero } from "./Hero";
 import { ImportDemo } from "./ImportDemo";
 import { Formats } from "./Formats";
 import { AudioPot } from "./AudioPot";
-import { PhoneTour } from "./PhoneTour";
-import { StickerWall } from "./StickerWall";
+import { Together } from "./Together";
+import { UiPreview } from "./UiPreview";
 import { Platforms } from "./Platforms";
 import { Faq } from "./Faq";
 import { Footer } from "./Footer";
@@ -26,8 +26,8 @@ export default function PacApp() {
           <ImportDemo />
           <Formats />
           <AudioPot />
-          {/* <PhoneTour /> */}
-          <StickerWall />
+          <Together />
+          <UiPreview />
           <Platforms />
           <Faq />
         </main>

@@ -107,25 +107,34 @@ export function ImportDemo() {
               Local import
             </span>
             <h2 className="kt-display mt-4 text-[clamp(2.6rem,6vw,5rem)] leading-[0.9] text-[#141217]">
-              Export to library
+              Your library,
               <br />
-              in one tap.
+              on your device.
             </h2>
-            <p className="mt-5 max-w-md text-[18px] font-medium leading-[1.55] text-[#141217]/80">
-              Pick a source, hit import and watch PAC match it locally. Nothing leaves your computer — every track lands straight in your offline library.
-            </p>
           </Reveal>
 
-          <div className="mt-8 space-y-3">
+          <div className="mt-8 space-y-4">
             {[
-              { label: "Dropped", sub: "Parsed locally in ms", icon: Send },
-              { label: "Matched", sub: "Catalog & covers pinned", icon: Eye },
-              { label: "Ready offline", sub: "SponsorBlock & .lrc saved", icon: Check },
+              {
+                label: "Bring your Spotify library",
+                sub: "Ask Spotify for your data and pick the my_spotify_data.zip it sends you: your liked songs, playlists, saved albums and followed artists are matched in the catalog and added to your library. Nothing is sent to Spotify.",
+                icon: Send,
+              },
+              {
+                label: "Downloads for offline",
+                sub: "A download keeps the song's original audio inside PAC and plays without internet, with its synced lyrics. The non-music parts (SponsorBlock) are skipped offline too.",
+                icon: Eye,
+              },
+              {
+                label: "Very loud",
+                sub: "A fourth volume level next to Quiet, Normal and Loud: -7 LUFS. Quiet songs get up to 8 dB louder, and the limiter keeps their peaks clean.",
+                icon: Check,
+              },
             ].map((s, i) => {
               const active = stepIndex >= i;
               const Icon = s.icon;
               return (
-                <div key={s.label} className="flex items-center gap-4">
+                <div key={s.label} className="flex items-start gap-4">
                   <motion.span
                     animate={
                       active

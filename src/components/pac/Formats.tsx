@@ -46,13 +46,16 @@ export function Formats() {
       <div className="mx-auto max-w-4xl px-5 text-center sm:px-8">
         <Reveal>
           <span className="kt-sticker-sm inline-block rounded-full bg-[#FFF5EA] px-3.5 py-1 text-xs font-extrabold tracking-[0.12em] uppercase">
-            Native codecs
+            Catalog
           </span>
           <h2 className="kt-display mt-4 text-[clamp(2.6rem,6vw,5rem)] leading-[0.9] text-[#141217]">
-            Stream in 256.
+            No account?
             <br />
-            Hold FLAC. Swap in a blink.
+            Still everything.
           </h2>
+          <p className="mx-auto mt-5 max-w-2xl text-[18px] font-medium leading-[1.55] text-[#141217]/85">
+            Search songs, albums, artists and playlists, with a best-result card and results that update as you type. The whole YouTube Music catalog is there without an account, and every song is pinned to exactly that recording.
+          </p>
         </Reveal>
 
         <Reveal delay={0.1} className="mt-10">
@@ -115,18 +118,27 @@ export function Formats() {
           </div>
         </Reveal>
 
-        <div className="mt-10 grid gap-4 sm:grid-cols-3">
+        <div className="mt-10 grid gap-4 text-left sm:grid-cols-3">
           {[
-            { big: "4", sub: "Windows, Linux, macOS, Android" },
-            { big: "0", sub: "Telemetry, ads or accounts" },
-            { big: "-7 LUFS", sub: "Very Loud clean peak limiter" },
+            {
+              title: "Spotify export",
+              sub: "Import your Spotify library from Spotify's data export: liked songs, playlists, albums and artists",
+            },
+            {
+              title: "YouTube Music",
+              sub: "YouTube Music: albums, full discographies, moods and the home feed",
+            },
+            {
+              title: "MusicBrainz",
+              sub: "Or the open MusicBrainz catalog, switched any time in Settings",
+            },
           ].map((s) => (
             <div
-              key={s.big}
+              key={s.title}
               className="kt-sticker rounded-[24px] bg-[#FFF5EA] px-5 py-6 transition-transform duration-200 hover:-translate-y-1 hover:-rotate-1"
             >
-              <div className="kt-display text-4xl text-[#141217]">{s.big}</div>
-              <div className="mt-1.5 text-sm font-bold text-[#141217]/75">{s.sub}</div>
+              <div className="kt-display text-2xl text-[#141217]">{s.title}</div>
+              <div className="mt-2 text-sm font-bold leading-snug text-[#141217]/75">{s.sub}</div>
             </div>
           ))}
         </div>

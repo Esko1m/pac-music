@@ -131,6 +131,14 @@ export function Footer() {
 
         <div className="mt-6 flex flex-wrap items-center justify-between gap-4 border-t border-[#FFF5EA]/15 pt-6 text-xs font-medium text-[#FFF5EA]/60">
           <span>© 2026 PAC. Open source MIT. Not affiliated with Spotify, YouTube, or Google.</span>
+          <a
+            href="https://github.com/Esko1m"
+            target="_blank"
+            rel="noreferrer"
+            className="text-[#FFF5EA]/75 no-underline transition-colors hover:text-[#C6B0FF] hover:underline"
+          >
+            Dev · github.com/Esko1m
+          </a>
         </div>
       </div>
     </footer>

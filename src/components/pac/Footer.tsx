@@ -18,9 +18,10 @@ const COLUMNS: { title: string; links: { label: string; href: string; external?:
     ],
   },
   {
-    title: "Platform",
+    title: "Platforms",
     links: [
-      { label: "Windows x64 Installer", href: "#pac-platforms" },
+      { label: "Windows x64 Installer", href: "/pacSetup.exe" },
+      { label: "Android arm64 (.apk)", href: "/pac-0.18.0-android.apk" },
     ],
   },
 ];

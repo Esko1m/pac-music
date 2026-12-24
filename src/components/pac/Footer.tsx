@@ -21,6 +21,7 @@ const COLUMNS: { title: string; links: { label: string; href: string; external?:
     title: "Platforms",
     links: [
       { label: "Windows x64 Installer", href: "/pacSetup.exe" },
+      { label: "macOS Apple Silicon (.dmg)", href: "/pac-0.18.0-arm64.dmg" },
       { label: "Android arm64 (.apk)", href: "/pac-0.18.0-android.apk" },
     ],
   },

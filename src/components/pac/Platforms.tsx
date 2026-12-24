@@ -3,6 +3,26 @@ import { ArrowRight, Check } from "lucide-react";
 import { COLORS, PLATFORM_PLANS } from "./data";
 import { Magnetic, Reveal } from "./ui";
 
+const MACOS_CARD = {
+  name: "macOS",
+  sub: "Apple Silicon (arm64) · .dmg",
+  installerLabel: "pac-0.18.0-arm64.dmg",
+  shortLabel: "macOS .dmg",
+  installerNote: "Drag PAC to Applications",
+  bg: COLORS.paper,
+  ctaBg: COLORS.ink,
+  ctaFg: COLORS.paper,
+  tilt: 0,
+  href: "/pac-0.18.0-arm64.dmg",
+  downloadName: "pac-0.18.0-arm64.dmg",
+  features: [
+    "Native Apple Silicon C++20 build",
+    "Synced word-by-word lyrics & karaoke",
+    "Offline downloads with SponsorBlock",
+    "In-app one-click updates",
+  ],
+};
+
 const ANDROID_CARD = {
   name: "Android",
   sub: "Android 10 or newer · arm64",
@@ -12,7 +32,7 @@ const ANDROID_CARD = {
   bg: COLORS.mintSoft,
   ctaBg: COLORS.ink,
   ctaFg: COLORS.paper,
-  tilt: 1.2,
+  tilt: 1.5,
   href: "/pac-0.18.0-android.apk",
   downloadName: "pac-0.18.0-android.apk",
   features: [
@@ -29,10 +49,11 @@ export function Platforms() {
     {
       ...win,
       bg: COLORS.lilacSoft,
-      tilt: -1.2,
+      tilt: -1.5,
       shortLabel: win.installerLabel,
       downloadName: "pacSetup.exe",
     },
+    MACOS_CARD,
     ANDROID_CARD,
   ];
 
@@ -51,7 +72,7 @@ export function Platforms() {
           </p>
         </Reveal>
 
-        <div className="mx-auto mt-12 grid max-w-4xl gap-6 md:grid-cols-2">
+        <div className="mx-auto mt-12 grid max-w-6xl gap-6 lg:grid-cols-3">
           {cards.map((card) => (
             <motion.article
               key={card.name}
